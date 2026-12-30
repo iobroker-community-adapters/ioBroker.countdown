@@ -41,8 +41,7 @@ who created pre V3.x.x releases of this adapter.
 	### **WORK IN PROGRESS**0
 -->
 ### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22.19.0 now
-- (copilot) Adapter requires node.js >= 22 now
+- (copilot) Adapter requires node.js >= 22.22.2 now
 
 ### 3.1.0 (2026-02-23)
 - (R3dRuM) Added option to sort countdowns by date in HTML and JSON output
